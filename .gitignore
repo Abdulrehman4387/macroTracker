@@ -1,0 +1,64 @@
+# ========================
+# Django
+# ========================
+*.pyc
+*.pyo
+__pycache__/
+*.pyd
+*.pdb
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+*.log
+*.pot
+
+# Media and Static (generated files)
+/media/
+/staticfiles/
+/static/
+
+# ========================
+# Virtual Environment
+# ========================
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# ========================
+# Environment Variables
+# ========================
+.env
+.env.local
+.env.production
+secrets.py
+
+# ========================
+# Mac OS junk
+# ========================
+.DS_Store
+.DS_Store?
+._*
+__MACOSX/
+.Spotlight-V100
+.Trashes
+Icon?
+ehthumbs.db
+Thumbs.db
+
+# ========================
+# IDEs & Editors
+# ========================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ========================
+# Misc
+# ========================
+*.bak
+*.swp
+*.swo
+*.tmp
